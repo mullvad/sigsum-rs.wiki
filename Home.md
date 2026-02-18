@@ -7,5 +7,6 @@ Welcome to the sigsum-rs wiki!
 - [ ] Bump version in Cargo.toml
 - [ ] Add a new CHANGELOG heading `## [X.Y.Z] - YYYY-MM-DD` just under `## [Unreleased]`
 - [ ] Make sure no notable changes are missing
-- [ ] Create git signed tag `git tag -S vX.Y.Z`
+- [ ] Commit with a message like "Prepare vX.Y.Z release" (don't forget to push to main!)
+- [ ] Create git signed tag `git tag -S vX.Y.Z` 
 - [ ] Upload to crates.io: `cargo publish`
