@@ -8,5 +8,5 @@ Welcome to the sigsum-rs wiki!
 - [ ] Add a new CHANGELOG heading `## [X.Y.Z] - YYYY-MM-DD` just under `## [Unreleased]`
 - [ ] Make sure no notable changes are missing
 - [ ] Commit with a message like "Prepare vX.Y.Z release" (don't forget to push to main!)
-- [ ] Create git signed tag `git tag -S vX.Y.Z` 
+- [ ] Create git signed tag `git tag --sign vX.Y.Z` 
 - [ ] Upload to crates.io: `cargo publish`
