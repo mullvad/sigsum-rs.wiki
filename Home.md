@@ -10,3 +10,6 @@ Welcome to the sigsum-rs wiki!
 - [ ] Commit with a message like "Prepare vX.Y.Z release" (don't forget to push to main!)
 - [ ] Create git signed tag `git tag --sign vX.Y.Z` 
 - [ ] Upload to crates.io: `cargo publish`
+
+Tips:
+- [cargo-public-api](https://github.com/cargo-public-api/cargo-public-api) is nice to check for API changes
